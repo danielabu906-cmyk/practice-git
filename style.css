@@ -1,0 +1,597 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+:root {
+  --primary-color: rgb(239, 192, 130);
+  --text-color: rgba(0, 0, 0, 0.5);
+  --heading-font: "Great Vibes", cursive;
+}
+
+/* ------------GENERAL STYLES-------------- */
+section {
+  padding: 50px 30px;
+}
+
+section h1 {
+  font-size: 6rem;
+  font-family: var(--heading-font);
+  color: var(--primary-color);
+  overflow: visible;
+  transform: translateY(40px);
+  text-align: center;
+}
+
+section h2 {
+  transform: translateY(-5px);
+  font-size: 3rem;
+  text-align: center;
+}
+
+header {
+  padding: 30px 0;
+  min-height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)),
+    url(daniel.jpg);
+  color: white;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* ---------------------navbar------------------- */
+#nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* background-color: orange; */
+  padding: 10px;
+  font-family: "Stack Sans Text", sans-serif;
+  border-bottom: 1px solid white;
+}
+
+#nav-bar>div {
+  display: flex;
+  /* background-color: gray; */
+  justify-content: space-between;
+  align-items: center;
+}
+
+#nav-links {
+  display: flex;
+  list-style-type: none;
+}
+
+#nav-links li {
+  margin: 0 20px;
+  font-size: small;
+  cursor: pointer;
+}
+
+#nav-bar>div>button {
+  padding: 15px;
+  background-color: burlywood;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+#menu-bar {
+  display: none !important;
+  color: var(--primary-color);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+/* ---------HERO SECTION---------- */
+.hero-section {
+  /* text-align: center;
+  margin-top: 100px; */
+  /* background-color: burlywood; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.hero-section>h1:nth-of-type(1) {
+  color: burlywood;
+  font-family: "Great vibes", static;
+  font-size: 5rem;
+}
+
+.hero-section>h1:nth-of-type(2) {
+  font-size: 5rem;
+  letter-spacing: 1rem;
+  font-family: "Stack Sans Text", sans-serif;
+  color: white;
+}
+
+.hero-food {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 20px;
+}
+
+.hero-food>img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.hero-section>div {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 7rem;
+}
+
+/* ------------------- SERVICES SECTION ------------------- */
+
+.services-section {
+  text-align: center;
+  padding: 80px 20px;
+  font-family: "Stack Sans Text", sans-serif;
+}
+
+.services-title {
+  font-family: "Great Vibes", cursive;
+  font-size: 5rem;
+  color: burlywood;
+}
+
+.services-subtitle {
+  font-size: 3rem;
+  letter-spacing: 0.3rem;
+  margin-top: -20px;
+  font-weight: bold;
+}
+
+.services-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+  gap: 50px;
+}
+
+.service-box {
+  width: 300px;
+  text-align: center;
+}
+
+.service-icon {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+.service-box h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.service-box p {
+  font-size: 1rem;
+  color: gray;
+  line-height: 1.5rem;
+}
+
+.hero-testimony {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 20px;
+}
+
+.hero-happy>img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.hero-testimony>div {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 7rem;
+}
+
+.hero-happy {
+  width: 300px;
+  text-align: center;
+}
+
+.hero-testimony h1 {
+  font-size: 7rem;
+  color: burlywood;
+  font-family: "Great Vibes", cursive;
+}
+
+.hero-testimony h2 {
+  font-size: 2rem;
+  font-family: sans-serif;
+}
+
+.hero-happy h5 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  font-family: sans-serif;
+  color: burlywood;
+}
+
+.hero-happy h6 {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  font-family: sans-serif;
+  color: burlywood;
+}
+
+/* --------------about-section-------------- */
+#about-section {
+  padding: 50px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.about-img {
+  display: flex;
+}
+
+.about-img img {
+  height: 600px;
+  width: 400px;
+  object-fit: cover;
+  object-position: center;
+  margin: 0 10px;
+}
+
+.about-img img:nth-of-type(2) {
+  margin-top: 20px;
+}
+
+.about-content {
+  margin: 0 20px;
+  width: 700px;
+}
+
+.about-content h1 {
+  font-size: 6rem;
+  font-family: "Great Vibes", cursive;
+  color: burlywood;
+  overflow: visible;
+  transform: translatey(45px);
+}
+
+.about-content h2 {
+  transform: translatey(-5px);
+  font-size: 3rem;
+}
+
+.about-content p {
+  line-height: 2rem;
+  color: #727171;
+}
+
+/* ----------------our-chef--------------- */
+.chefs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  margin: 3rem 0;
+}
+
+.chef img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 7px;
+}
+
+.chef-content {
+  margin: 1rem 0.2rem;
+  font-family: "Stack Sans Text", sans-serif;
+}
+
+.chef-content p {
+  color: var(--text-color);
+  font-size: 0.8rem;
+  margin: 0.5rem 0;
+}
+
+.chef-icons {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--primary-color);
+}
+
+/* ================= SPECIALTIES MENU ================= */
+#specialties-section {
+  text-align: center;
+  padding: 70px 30px;
+}
+
+#specialties-section h1 {
+  font-size: 6rem;
+  font-family: "Great Vibes", cursive;
+  color: var(--primary-color);
+  margin-bottom: -20px;
+}
+
+#specialties-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  font-family: sans-serif;
+  letter-spacing: 3px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+}
+
+.menu-card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.menu-info {
+  padding: 20px;
+  text-align: left;
+  font-family: "Stack Sans Text", sans-serif;
+}
+
+.menu-info h3 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+  line-height: 1.4rem;
+  overflow: hidden;
+}
+
+.menu-info .price {
+  float: right;
+  font-size: 1.2rem;
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+.menu-info p {
+  font-size: 0.9rem;
+  color: var(--text-color);
+  margin: 10px 0 15px 0;
+}
+
+.menu-info button {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.menu-info button:hover {
+  opacity: 0.9;
+}
+
+#menu-2 {
+  position: relative;
+}
+
+.menu-grid2 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.item {
+  width: 100%;
+  min-height: 100px;
+  position: relative;
+}
+
+.item:nth-of-type(1) {
+  background-image: url(dan9.jpg);
+  grid-row: 1/3;
+  background-position: center;
+  background-size: cover;
+  height: 492.812px;
+  width: 370px;
+  border-radius: 12px;
+}
+
+.item:nth-of-type(2) {
+  background-image: url(dan8.jpg);
+  grid-row: 1/3;
+  background-position: center;
+  background-size: cover;
+  height: 492.812px;
+  width: 370px;
+  border-radius: 12px;
+}
+
+.item:nth-of-type(3) {
+  background-image: url(daniel.jpg);
+  background-size: cover;
+  width: 370px;
+  height: 231.25px;
+  border-radius: 12px;
+}
+
+.item:nth-of-type(4) {
+  background-image: url(vegan-4809593_1280.jpg);
+  background-size: cover;
+  width: 370px;
+  height: 231.25px;
+  border-radius: 12px;
+}
+
+.item:nth-of-type(5) {
+  grid-column: 1/3;
+  background-image: url(cake-7948556_1280.jpg);
+  background-size: cover;
+  height: 231px;
+  width: 770px;
+  border-radius: 12px;
+}
+
+.item:nth-of-type(6) {
+  background-image: url(wine-8949009_1280.jpg);
+  background-size: cover;
+  width: 370px;
+  height: 231.25px;
+  border-radius: 12px;
+}
+
+.item p {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50% -50%);
+  text-align: center;
+  background-color: whitesmoke;
+  padding: 10px;
+  border-radius: 10px;
+  font-family: var(--heading-font);
+  letter-spacing: 5px;
+}
+
+.item p:hover {
+  background-color: burlywood;
+  color: white;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  body {
+    /* background-color: red; */
+  }
+}
+
+@media screen and (max-width: 480px) {
+  body {
+    /* background-color: purple; */
+  }
+
+  section {
+    padding: 15px 30px;
+  }
+
+  section h1 {
+    font-size: 5rem;
+  }
+
+  section h2 {
+    font-size: 2.5rem;
+  }
+
+  #nav-links {
+    display: none;
+  }
+
+  #nav-bar button {
+    display: none;
+  }
+
+  #menu-bar {
+    display: block !important;
+  }
+
+  .hero-section {
+    padding: 10px;
+  }
+
+  .hero-section>h1:nth-of-type(2) {
+    font-size: 2rem;
+  }
+
+  .hero-food {
+    margin: 0 10px;
+  }
+
+  .hero-food>img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .hero-food h3 {
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  .hero-food p {
+    font-size: 12px;
+    text-align: center;
+  }
+
+  #about-section {
+    flex-direction: column;
+  }
+
+  .about-img img {
+    max-width: 160px;
+    height: 400px;
+  }
+
+  .about-content {
+    text-align: center;
+  }
+
+  .about-content h1,
+  .about-content h2 {
+    text-align: center;
+  }
+
+  .chefs {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .chef-content {
+    text-align: center;
+  }
+
+  /* -------Discover------- */
+  .menu-grid2 {
+    gap: 15px;
+    flex-wrap: wrap;
+    display: flex;
+  }
+
+  .item:nth-of-type(3) {
+    width: 370px;
+    height: 450px;
+  }
+
+  .item:nth-of-type(4) {
+    width: 370px;
+    height: 450px;
+  }
+
+  .item:nth-of-type(6) {
+    width: 370px;
+    height: 450px;
+  }
+
+  .item:nth-of-type(5) {
+    width: 370px;
+  }
+}
